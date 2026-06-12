@@ -1,0 +1,345 @@
+/* ── VARIABLES & GLOBALS ── */
+.hu-page {
+  min-height: 100vh;
+  background: #0d0d0d;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  padding: 0 40px 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── NAVBAR ── */
+.hu-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 60px;
+}
+
+.hu-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.hu-logo-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #efff00, #ffd60a);
+  box-shadow: 0 0 20px rgba(239, 255, 0, 0.4);
+}
+
+.hu-logo-text {
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.hu-logo-text span {
+  color: #efff00;
+}
+
+.hu-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hu-greeting {
+  font-size: 15px;
+  color: #888;
+}
+
+.hu-greeting strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.hu-logout {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.hu-logout:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ── HERO ── */
+.hu-hero {
+  max-width: 800px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.hu-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: rgba(239, 255, 0, 0.08);
+  border: 1px solid rgba(239, 255, 0, 0.2);
+  border-radius: 999px;
+  font-size: 12px;
+  color: #efff00;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.hu-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #efff00;
+  animation: pulse 1.6s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.hu-hero-title {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.hu-hero-title em {
+  font-style: normal;
+  color: #efff00;
+}
+
+.hu-hero-sub {
+  font-size: 18px;
+  color: #888;
+  line-height: 1.5;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ── CARDS ── */
+.hu-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hu-card {
+  position: relative;
+  background: linear-gradient(145deg, #1a1a1a, #131313);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hu-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.hu-card--primary:hover {
+  border-color: rgba(239, 255, 0, 0.3);
+  box-shadow: 0 10px 40px rgba(239, 255, 0, 0.05);
+}
+
+.hu-card--secondary:hover {
+  border-color: rgba(0, 255, 170, 0.3);
+  box-shadow: 0 10px 40px rgba(0, 255, 170, 0.05);
+}
+
+/* Glow effects */
+.hu-card-glow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(239, 255, 0, 0.15) 0%, rgba(0,0,0,0) 70%);
+  transform: translate(30%, -30%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hu-card-glow--alt {
+  background: radial-gradient(circle, rgba(0, 255, 170, 0.15) 0%, rgba(0,0,0,0) 70%);
+}
+
+/* Icons */
+.hu-card-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(239, 255, 0, 0.1);
+  color: #efff00;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.hu-card-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.hu-card-icon--alt {
+  background: rgba(0, 255, 170, 0.1);
+  color: #00ffaa;
+}
+
+/* Content */
+.hu-card-content {
+  flex-grow: 1;
+}
+
+.hu-card-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #efff00;
+  margin-bottom: 12px;
+}
+
+.hu-card-tag--alt {
+  color: #00ffaa;
+}
+
+.hu-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.hu-card-desc {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Features list */
+.hu-card-features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.hu-card-features span {
+  font-size: 13px;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Arrow */
+.hu-card-arrow {
+  align-self: flex-start;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 18px;
+  transition: all 0.3s;
+}
+
+.hu-card:hover .hu-card-arrow {
+  background: #efff00;
+  color: #0d0d0d;
+  transform: translateX(5px);
+}
+
+.hu-card:hover .hu-card-arrow--alt {
+  background: #00ffaa;
+  color: #0d0d0d;
+}
+
+/* ── FOOTER ── */
+.hu-footer {
+  margin-top: auto;
+  text-align: center;
+  padding-top: 60px;
+  font-size: 13px;
+  color: #444;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hu-page {
+    padding: 0 20px 40px;
+  }
+  
+  .hu-navbar {
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 0;
+  }
+  
+  .hu-hero-title {
+    font-size: 32px;
+  }
+  
+  .hu-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hu-card-icon svg {
+  font-size: 42px;
+}
+
+.hu-card-features span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hu-card-features svg {
+  font-size: 14px;
+}
+
+.hu-card-arrow svg {
+  font-size: 20px;
+}
+
+.hu-card-arrow,
+.hu-card-arrow--alt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

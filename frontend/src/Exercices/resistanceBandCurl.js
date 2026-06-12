@@ -1,0 +1,1 @@
+export { getCurlBicepsAngles as getResistanceBandCurlAngles } from "./curlBiceps";
