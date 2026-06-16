@@ -67,23 +67,22 @@ ROBOFLOW_MODELS = {
 
 DATA_UPLOAD_MAX_NUMBER_FILES = 5 
 FILE_UPLOAD_MAX_MEMORY_SIZE = 8 * 1024 * 1024
-# Ajouter après ROBOFLOW_MODELS
+
 MAX_UPLOAD_IMAGES = 5
 MAX_FILE_SIZE_MB = 8
 
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'ai_coaching',
+        'NAME': 'nom_de_la_database',
         'USER': 'postgres',
-        'PASSWORD': 'postgres123',  
+        'PASSWORD': '********',  
         'HOST': 'localhost',
         'PORT': '5432',
     }
 }
 CORS_ALLOW_ALL_ORIGINS = True
 
-# ✅ Static (obligatoire sinon warning)
 STATIC_URL = 'static/'
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"
